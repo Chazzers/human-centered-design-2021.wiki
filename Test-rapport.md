@@ -1,0 +1,8 @@
+Merijn is een briljante developer die moeite heeft met fijne motoriek en in een rolstoel zit. Hij is 44 jaar oud en woont samen met zijn vrouw en twee kinderen. Als tech chief architect zorgt hij ervoor dat alle meta-data voor vrijwel elke muziek streaming dienst ter wereld klopt. Merijn houdt voor de rest erg van takkeherrie (Metal), en is groot fan van Dark-mode op de computer. 
+
+Voor werk gebruikt hij een macbook met 3 beeldschermen. Zijn macbook bedient hij door middel van zijn keyboard en trackpad. Aangezien hij moeite heeft met fijne motoriek is het beter voor hem om zo min mogelijk handelingen te doen om zijn doel op het web te bereiken. 
+
+Merijn gebruikt bijvoorbeeld niet een text editor op de gewone manier. Hij maakt gebruik van VIM om zich te navigeren tijdens het developen. Dit is een goede oplossing voor hem omdat er veel shortcuts zijn die het aantal handelingen verminderen. Ook maakt hij gebruik van Komodo editor. De browser die hij gebruikt is Chrome. 
+
+Hij heeft een verzoek gedaan om een meer toegankelijke reisplanner te maken die hij snel en gemakkelijk kan bedienen. Merijn ging voor covid, vaak met de trein van Eindhoven naar Amsterdam, waar zijn kantoor zit. Het boeken van rolstoelhulp en het plannen van zijn reis is al aardig en semantisch geregeld door de NS zelf, maar het kan een stuk makkelijker voor hem. Als hij thuis is dan regelt hij de avond van tevoren al rolstoel-assistentie bij de NS. Maar als developer is de tijd die hij op kantoor spendeerd iets meer variabel. Hij kan soms eerder klaar zijn of zal soms tot laat bezig zijn. Hierdoor zou het fijn zijn als hij op een makkelijke manier in weinig stappen zijn reis zou kunnen boeken over bijvoorbeeld een uur of twee. 
+
