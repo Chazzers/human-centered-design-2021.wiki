@@ -1,4 +1,4 @@
-Merijn kon er niet bij zijn deze week dus hebben we getest met Vasilis. Ik heb mijn minidemo getest van de reisplannen met ns. 
+Marijn kon er niet bij zijn deze week dus hebben we getest met Vasilis. Ik heb mijn minidemo getest van de reisplannen met ns. 
 
 Opmerkingen
 
