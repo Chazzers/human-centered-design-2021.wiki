@@ -10,7 +10,7 @@ Mijn website is ontworpen door de volgende situatie in mijn achter hoofd te houd
 - Kan maar een hand gebruiken
 - Bekend met vim shortcuts
 
-# Ignore conventions
+## Ignore conventions
 
 Kijk niet naar de standaarden aangezien die moeten werken voor vrijwel iedereen. Zorg ervoor dat je product voldoet aan de standaarden van de persoon voor wie je ontwerpt.
 
