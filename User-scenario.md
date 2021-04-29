@@ -1,0 +1,5 @@
+Het scenario voor mijn app is vooral gebasseerd voor het verkeer naar en van werk. 
+
+Marijn wilt naar huis en moet vanwege zijn motorische beperking reisassistentie aanvragen bij de NS. Hij gaat naar de website en klikt op de knop: 'naar huis'. Hij krijgt drie chronologische opties voor zich. Hij besluit de tweede trein te nemen voor de verandering aangezien hij dan genoeg tijd heeft om een aantal van zijn trello taken heen en weer te slepen. 
+
+Hij klikt op de knop boek reisassistentie en wordt doorgestuurd naar de laatste pagina waar hij kan zien dat zijn boeking geslaagd is. Nadat hij klaar is met zijn taken heen en weer slepen kijkt hij nogmaals naar zijn boeking om zichzelf op de hoogte te stellen van boekingstijd. Hij ziet rechtsbovenin bij de header van de site een gitaar icoontje en besluit erop te klikken. Hij klikt op de pijltjes toetsen om de gitaargeluiden af te laten spelen en vermaakt zich totdat hij klaar is om te vertrekken naar het station. 
